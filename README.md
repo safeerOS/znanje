@@ -11,6 +11,12 @@ Vsak zapisek je napisan po svoje (ne prepis), ima navedeno izvirno gradivo, avto
 - `omrezje/tcp-nadzor-zasicenja.md`: AIMD, slow start, fast retransmit, CUBIC
 - `omrezje/cakalne-vrste-zakasnitev.md`: RED, ECN, Vegas, BBR, DCTCP, zakasnitev zaradi vrst
 
+### Sočasnost (niti, ključavnice, dogodki)
+- `sococasnost/kljucavnice.md`: ključavnice, atomarni ukazi, vrtenje in spanje, futex
+- `sococasnost/pogojne-spremenljivke.md`: čakanje na stanje, proizvajalec in porabnik, `while` namesto `if`
+- `sococasnost/napake-sococasnosti.md`: vzorci napak, smrtni objem in obramba
+- `sococasnost/dogodkovna-sococasnost.md`: zanka dogodkov, `select()`, asinhroni V/I
+
 ### Računalništvo od temeljev
 - `racunalnistvo/ossu-ucni-nacrt.md`: pregled poti OSSU (Open Source Society University)
 - `racunalnistvo/gradivo-za-branje.md`: prosto dostopni učbeniki in tečaji (povezave)
