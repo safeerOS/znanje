@@ -21,6 +21,11 @@ Vsak zapisek je napisan po svoje (ne prepis), ima navedeno izvirno gradivo, avto
 - `racunalnistvo/ossu-ucni-nacrt.md`: pregled poti OSSU (Open Source Society University)
 - `racunalnistvo/gradivo-za-branje.md`: prosto dostopni učbeniki in tečaji (povezave)
 
+### Jezikovni modeli
+- `jezikovni-modeli/temeljni-clanki.md`: kratke razlage zamisli osmih temeljnih člankov (Transformer, BERT, GPT-2, zakoni skaliranja, učenje pri danem računu, sledenje navodilom, generiranje z iskanjem, pisanje programov) s povezavami
+- `jezikovni-modeli/iskanje-v-kontekstu.md`: dodajanje najdenih dokumentov v vhod obstoječega modela brez učenja (In-Context RALM)
+- `jezikovni-modeli/veriga-misli.md`: sklepanje po korakih z zgledi v navodilu (chain-of-thought)
+
 ## Napake in izboljšave
 Opazili ste napako ali nejasnost? Odprite Issue ali pošljite popravek. Zapisi so razumevanje avtorjev, ne zamenjava izvirnega gradiva: vedno preverite pri viru.
 
